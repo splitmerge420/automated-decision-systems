@@ -1,0 +1,1 @@
+# Automated Decision Systems\n\nAutomated Decision Systems - Evidence-based systemic critique.\n\nKeywords: automated, decision, systems\n\nView full investigation: https://ai-labor-truth.manus.space
